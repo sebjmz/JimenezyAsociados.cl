@@ -6,65 +6,124 @@
     <title>Plataformas bajas para departamentos | Jiménez & Asociados</title>
     <meta name="description" content="Plataformas bajas para departamentos pequeños en Viña del Mar y Concón. Entrega e instalación local.">
     <link rel="canonical" href="https://jimenezyasociados.cl/plataformas.html">
-    <link rel="stylesheet" href="css/tw.css">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <style>
-        body { font-family: 'Inter', sans-serif; background-color: #0a0a0a; color: #ffffff; }
-        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Inter, system-ui, -apple-system, sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            line-height: 1.5;
+        }
+        a { color: inherit; text-decoration: none; }
+        .nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+            background: rgba(0,0,0,0.7); backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding: 16px 24px;
+        }
+        .nav-inner {
+            max-width: 1120px; margin: 0 auto;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .brand { font-size: 20px; font-weight: 800; letter-spacing: -0.05em; }
+        .brand span { color: #3b82f6; }
+        .nav-links { display: flex; gap: 32px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.7); }
+        .nav-links a:hover { color: #60a5fa; }
+        .btn-wa {
+            background: #2563eb; color: white; padding: 8px 16px; border-radius: 999px;
+            font-size: 12px; font-weight: 800; text-transform: uppercase;
+        }
+        .btn-wa:hover { background: #1d4ed8; }
+        .hero {
+            padding: 140px 24px 80px; text-align: center;
+        }
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 64px); font-weight: 800; margin: 0 0 24px; line-height: 1.1;
+        }
+        .hero p {
+            font-size: 20px; color: #9ca3af; max-width: 640px; margin: 0 auto 40px;
+        }
+        .btn-primary {
+            display: inline-block; background: #2563eb; color: white;
+            padding: 16px 32px; border-radius: 12px; font-weight: 700; font-size: 18px;
+        }
+        .btn-primary:hover { background: #1d4ed8; }
+        .section {
+            max-width: 800px; margin: 0 auto; padding: 0 24px 48px;
+        }
+        .card {
+            background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 24px; padding: 32px; margin-bottom: 24px;
+        }
+        .card h2 { margin: 0 0 16px; font-size: 24px; }
+        .card p, .card li { color: #d1d5db; }
+        .card ul { margin: 0; padding-left: 0; list-style: none; }
+        .card li { margin-bottom: 12px; }
+        .cta-card { text-align: center; }
+        .btn-white {
+            display: inline-block; background: white; color: black;
+            padding: 16px 32px; border-radius: 12px; font-weight: 700; font-size: 18px;
+        }
+        .btn-white:hover { background: #f3f4f6; }
+        footer {
+            text-align: center; padding: 48px 24px; color: #6b7280; font-size: 14px;
+            border-top: 1px solid rgba(255,255,255,0.1); margin-top: 48px;
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+        }
     </style>
 </head>
-<body class="bg-black text-white">
-    <!-- Navbar -->
-    <nav class="fixed w-full z-50 bg-black/50 backdrop-blur-md border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-2 md:px-6 py-4 flex justify-between items-center">
-            <div class="text-[15px] md:text-2xl font-extrabold tracking-tighter">
-                <a href="/">JIMÉNEZ<span class="text-blue-500">&</span>ASOCIADOS</a>
+<body>
+    <nav class="nav">
+        <div class="nav-inner">
+            <div class="brand"><a href="/">JIMÉNEZ<span>&</span>ASOCIADOS</a></div>
+            <div class="nav-links">
+                <a href="tasacion.html">Tasación</a>
+                <a href="arriendos.html">Arriendos</a>
+                <a href="propiedades.html">Propiedades</a>
             </div>
-            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest text-white/70">
-                <a href="tasacion.html" class="hover:text-blue-400 transition">Tasación</a>
-                <a href="arriendos.html" class="hover:text-blue-400 transition">Arriendos</a>
-                <a href="propiedades.html" class="hover:text-purple-400 transition">Propiedades</a>
-            </div>
-            <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20una%20plataforma%20para%20un%20departamento%20en%20Vi%C3%B1a%20o%20Conc%C3%B3n" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-full text-xs font-black uppercase">WhatsApp</a>
+            <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20una%20plataforma%20para%20un%20departamento%20en%20Vi%C3%B1a%20o%20Conc%C3%B3n" class="btn-wa">WhatsApp</a>
         </div>
     </nav>
 
-    <!-- Hero -->
-    <header class="pt-32 pb-20 px-6 text-center">
-        <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">Plataformas bajas<br>para departamentos pequeños</h1>
-        <p class="text-xl text-gray-400 max-w-2xl mx-auto mb-10">Hace que el dormitorio se vea más amplio y limpio.<br>Entrega e instalación en Viña del Mar y Concón.</p>
-        <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20una%20plataforma%20para%20un%20departamento%20en%20Vi%C3%B1a%20o%20Conc%C3%B3n" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold text-lg">Cotizar por WhatsApp</a>
+    <header class="hero">
+        <h1>Plataformas bajas<br>para departamentos pequeños</h1>
+        <p>Hace que el dormitorio se vea más amplio y limpio.<br>Entrega e instalación en Viña del Mar y Concón.</p>
+        <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20una%20plataforma%20para%20un%20departamento%20en%20Vi%C3%B1a%20o%20Conc%C3%B3n" class="btn-primary">Cotizar por WhatsApp</a>
     </header>
 
-    <section class="py-12 px-6 max-w-4xl mx-auto space-y-8">
-        <div class="glass-card p-8 rounded-3xl">
-            <h2 class="text-2xl font-bold mb-4">Para quién es</h2>
-            <p class="text-gray-300">Departamentos de 40 a 70 m² en Viña del Mar, Concón y Reñaca, donde el dormitorio se siente apretado o se ve desordenado con una cama tradicional.</p>
+    <section class="section">
+        <div class="card">
+            <h2>Para quién es</h2>
+            <p>Departamentos de 40 a 70 m² en Viña del Mar, Concón y Reñaca, donde el dormitorio se siente apretado o se ve desordenado con una cama tradicional.</p>
         </div>
 
-        <div class="glass-card p-8 rounded-3xl">
-            <h2 class="text-2xl font-bold mb-4">Qué incluye</h2>
-            <ul class="space-y-3 text-gray-300">
+        <div class="card">
+            <h2>Qué incluye</h2>
+            <ul>
                 <li>• Plataforma baja de madera (perfil bajo)</li>
                 <li>• Entrega e instalación en Viña y Concón</li>
                 <li>• Cotización según medidas del dormitorio</li>
             </ul>
         </div>
 
-        <div class="glass-card p-8 rounded-3xl">
-            <h2 class="text-2xl font-bold mb-4">Imágenes</h2>
-            <p class="text-gray-400">[Próximamente: fotos de la plataforma instalada en departamentos de la zona]</p>
+        <div class="card">
+            <h2>Imágenes</h2>
+            <p>[Próximamente: fotos de la plataforma instalada en departamentos de la zona]</p>
         </div>
 
-        <div class="glass-card p-8 rounded-3xl text-center">
-            <h2 class="text-2xl font-bold mb-4">Cotiza ahora</h2>
-            <p class="text-gray-400 mb-6">Dinos el tamaño de tu dormitorio y te respondemos con opciones y precio.</p>
-            <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20una%20plataforma%20para%20un%20departamento%20en%20Vi%C3%B1a%20o%20Conc%C3%B3n" class="inline-block bg-white text-black px-8 py-4 rounded-xl font-bold text-lg">Escribir por WhatsApp</a>
-            <p class="text-sm text-gray-500 mt-6">o escribe a plataformas@jimenezyasociados.cl</p>
+        <div class="card cta-card">
+            <h2>Cotiza ahora</h2>
+            <p style="margin-bottom: 24px;">Dinos el tamaño de tu dormitorio y te respondemos con opciones y precio.</p>
+            <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20una%20plataforma%20para%20un%20departamento%20en%20Vi%C3%B1a%20o%20Conc%C3%B3n" class="btn-white">Escribir por WhatsApp</a>
+            <p style="margin-top: 24px; font-size: 14px; color: #6b7280;">o escribe a plataformas@jimenezyasociados.cl</p>
         </div>
     </section>
 
-    <footer class="py-12 text-center text-gray-500 text-sm border-t border-white/10 mt-12">
+    <footer>
         <p>Jiménez & Asociados · Viña del Mar · Concón</p>
     </footer>
 </body>
