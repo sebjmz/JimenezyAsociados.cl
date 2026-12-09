@@ -44,39 +44,26 @@
             width: 100%;
             min-height: 100vh;
             background: #f7f5f2 url('/img/328682c9-2.jpg') center top / cover no-repeat;
-            display: flex;
-            align-items: center;
         }
-        .hero-overlay {
+        /* Área clickeable invisible sobre el botón de la imagen */
+        .click-area {
             position: absolute;
-            inset: 0;
-            background: linear-gradient(90deg, rgba(247,245,242,0.75) 0%, rgba(247,245,242,0.15) 45%, transparent 70%);
+            left: 4%;
+            top: 58%;
+            width: 220px;
+            height: 48px;
+            z-index: 10;
+            cursor: pointer;
         }
-        .cta-area {
-            position: relative;
-            z-index: 2;
-            padding: 140px 60px 60px;
-            max-width: 520px;
-        }
-        .cta-area a.btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: #f4efe8;
-            color: #1a1a1a;
-            border: 1px solid #e0d8ce;
-            padding: 12px 20px;
-            border-radius: 4px;
-            font-size: 13px;
-            font-weight: 500;
-            letter-spacing: 0.04em;
-            margin-top: 20px;
-        }
-        .cta-area a.btn:hover { background: #efe8df; }
         @media (max-width: 900px) {
             .nav-links { display: none; }
             .hero { min-height: 80vh; background-position: center; }
-            .cta-area { padding: 120px 24px 40px; max-width: none; }
+            .click-area {
+                left: 6%;
+                top: 62%;
+                width: 180px;
+                height: 44px;
+            }
         }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,11 +88,8 @@
     </nav>
 
     <section class="hero">
-        <div class="hero-overlay"></div>
-        <div class="cta-area">
-            <!-- El texto ya está en la imagen. Aquí solo el botón funcional -->
-            <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20la%20plataforma%20baja%20para%20un%20departamento" class="btn">Conocer colección →</a>
-        </div>
+        <!-- Área invisible clickeable sobre el botón de la imagen -->
+        <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20la%20plataforma%20baja%20para%20un%20departamento" class="click-area" aria-label="Conocer colección"></a>
     </section>
 </body>
 </html>
