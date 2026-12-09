@@ -43,26 +43,28 @@
             position: relative;
             width: 100%;
             min-height: 100vh;
-            background: #f7f5f2 url('/img/328682c9-2.jpg') center top / cover no-repeat;
+            background: #f7f5f2 url('/img/328682c9-2.jpg') center center / cover no-repeat;
         }
         /* Área clickeable invisible sobre el botón de la imagen */
         .click-area {
             position: absolute;
-            left: 4%;
-            top: 58%;
-            width: 220px;
-            height: 48px;
+            left: 5.5%;
+            top: 64%;
+            width: 240px;
+            height: 52px;
             z-index: 10;
             cursor: pointer;
+            /* Descomenta la siguiente línea temporalmente si quieres ver el área */
+            /* background: rgba(255,0,0,0.3); */
         }
         @media (max-width: 900px) {
             .nav-links { display: none; }
-            .hero { min-height: 80vh; background-position: center; }
+            .hero { min-height: 70vh; }
             .click-area {
                 left: 6%;
-                top: 62%;
-                width: 180px;
-                height: 44px;
+                top: 66%;
+                width: 200px;
+                height: 46px;
             }
         }
     </style>
@@ -88,7 +90,6 @@
     </nav>
 
     <section class="hero">
-        <!-- Área invisible clickeable sobre el botón de la imagen -->
         <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20la%20plataforma%20baja%20para%20un%20departamento" class="click-area" aria-label="Conocer colección"></a>
     </section>
 </body>
