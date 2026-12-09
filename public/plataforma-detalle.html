@@ -21,10 +21,10 @@
             position: fixed; top: 0; left: 0; right: 0; z-index: 50;
             background: rgba(247,245,242,0.95); backdrop-filter: blur(10px);
             border-bottom: 1px solid #eee9e3;
-            padding: 18px 40px;
+            padding: 16px 40px;
         }
         .nav-inner {
-            max-width: 1280px; margin: 0 auto;
+            max-width: 1400px; margin: 0 auto;
             display: flex; justify-content: space-between; align-items: center;
         }
         .brand { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
@@ -33,53 +33,87 @@
             color: #999; margin-top: 2px;
         }
         .nav-links {
-            display: flex; gap: 36px; font-size: 11px; text-transform: uppercase;
+            display: flex; gap: 32px; font-size: 11px; text-transform: uppercase;
             letter-spacing: 0.14em; color: #444; font-weight: 500;
         }
-        .nav-links a:hover { color: #000; }
         .btn-wa {
-            background: #1a1a1a; color: #fff; padding: 11px 18px; border-radius: 8px;
+            background: #1a1a1a; color: #fff; padding: 10px 16px; border-radius: 8px;
             font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-            display: flex; align-items: center; gap: 8px;
         }
-        .detail {
-            padding: 120px 40px 80px;
-            max-width: 1280px; margin: 0 auto;
-            display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: center;
+        .hero-detail {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            align-items: center;
+            padding: 100px 60px 60px;
+            max-width: 1400px;
+            margin: 0 auto;
+            gap: 40px;
         }
-        .detail-text { max-width: 420px; }
+        .text-col { padding-right: 20px; }
         .eyebrow {
-            font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase;
-            color: #888; margin-bottom: 16px;
+            font-size: 12px;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 20px;
         }
-        .detail h1 {
+        .text-col h1 {
             font-family: "Playfair Display", Georgia, serif;
-            font-size: clamp(40px, 4.5vw, 56px); font-weight: 500;
-            margin: 0 0 24px; line-height: 1.05; letter-spacing: -0.02em;
+            font-size: 58px;
+            font-weight: 500;
+            line-height: 0.98;
+            margin: 0 0 28px;
+            letter-spacing: -0.02em;
         }
-        .detail p {
-            font-size: 16px; color: #444; margin: 0 0 32px; line-height: 1.6;
+        .text-col p {
+            font-size: 16px;
+            color: #444;
+            max-width: 380px;
+            margin: 0 0 36px;
+            line-height: 1.6;
         }
-        .btn-primary {
-            display: inline-flex; align-items: center; gap: 8px;
-            background: #f4efe8; color: #1a1a1a; border: 1px solid #e6e0d8;
-            padding: 12px 20px; border-radius: 6px; font-weight: 500;
-            font-size: 13px; letter-spacing: 0.04em;
+        .btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #f4efe8;
+            color: #1a1a1a;
+            border: 1px solid #e0d8ce;
+            padding: 12px 20px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.04em;
         }
-        .btn-primary:hover { background: #efeae2; }
-        .detail-image img {
-            width: 100%; height: auto; border-radius: 8px; display: block;
+        .btn-outline:hover { background: #efe8df; }
+        .image-col img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            display: block;
         }
         .features {
-            max-width: 1000px; margin: 0 auto 80px; padding: 0 40px;
-            display: flex; gap: 48px; font-size: 12px; color: #666; letter-spacing: 0.05em;
+            display: flex;
+            gap: 60px;
+            padding: 40px 60px 80px;
+            max-width: 1400px;
+            margin: 0 auto;
+            font-size: 12px;
+            color: #666;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
         }
-        .features span { display: flex; align-items: center; gap: 8px; }
-        @media (max-width: 900px) {
+        .features span { display: flex; align-items: center; gap: 10px; }
+        @media (max-width: 1000px) {
             .nav-links { display: none; }
-            .detail { grid-template-columns: 1fr; padding: 100px 20px 40px; gap: 32px; }
-            .detail-text { max-width: none; }
-            .features { flex-direction: column; gap: 16px; padding: 0 20px; }
+            .hero-detail {
+                grid-template-columns: 1fr;
+                padding: 120px 24px 40px;
+                min-height: auto;
+            }
+            .text-col h1 { font-size: 42px; }
+            .features { flex-direction: column; gap: 20px; padding: 20px 24px 60px; }
         }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -99,18 +133,18 @@
                 <a href="#">Journal</a>
                 <a href="#">Contacto</a>
             </div>
-            <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20la%20plataforma%20baja%20para%20un%20departamento" class="btn-wa">Escríbenos por WhatsApp</a>
+            <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20la%20plataforma%20baja" class="btn-wa">Escríbenos por WhatsApp</a>
         </div>
     </nav>
 
-    <section class="detail">
-        <div class="detail-text">
+    <section class="hero-detail">
+        <div class="text-col">
             <div class="eyebrow">Artesanía japonesa</div>
-            <h1>Armonía en la forma<br>y el descanso</h1>
+            <h1>Armonía en la<br>forma y el<br>descanso</h1>
             <p>La plataforma baja combina la tradición del diseño japonés con el confort moderno. Baja, escultural y hecha para durar. Optimiza el espacio sin sacrificar presencia.</p>
-            <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20la%20plataforma%20baja%20para%20un%20departamento" class="btn-primary">Conocer colección →</a>
+            <a href="https://wa.me/56951134778?text=Hola%2C%20me%20interesa%20la%20plataforma%20baja" class="btn-outline">Conocer colección →</a>
         </div>
-        <div class="detail-image">
+        <div class="image-col">
             <img src="/img/aplataforma-1.jpg" alt="Plataforma baja de madera natural">
         </div>
     </section>
