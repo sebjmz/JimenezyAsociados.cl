@@ -1,6 +1,28 @@
 {
   "propiedades": [
     {
+      "id": "JA-11196",
+      "titulo": "Casa 6D con piscina, Bosques de Montemar",
+      "tipo": "Arriendo",
+      "tipoPropiedad": "Casa",
+      "comuna": "Concón",
+      "direccion": "Cinerarias, Bosques de Montemar",
+      "precio": "$2.700.000/mes",
+      "precioNumerico": 2700000,
+      "dormitorios": 6,
+      "banos": 4,
+      "m2": 220,
+      "piscina": true,
+      "descripcion": "Casa en el sector Cinerarias, Bosques de Montemar: 6 dormitorios, 4 baños, 220 m² construidos y aproximadamente 560 m² de terreno, con piscina y jardín privado.",
+      "imagen": "img/arriendo-casa-cinerarias-concon/01.jpg",
+      "url": "arriendo-casa-cinerarias-concon.html",
+      "destacada": false,
+      "contacto": "56951134778",
+      "estacionamiento": true,
+      "estacionamientos": 2,
+      "bodega": true
+    },
+    {
       "id": "PM-01",
       "titulo": "Casa con piscina, Pinares de Montemar",
       "tipo": "Arriendo",
